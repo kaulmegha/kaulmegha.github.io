@@ -12,7 +12,7 @@ This repository hosts her personal portfolio website, built to showcase her prof
 
 - **Repo:** [kaulmegha/kaulmegha.github.io](https://github.com/kaulmegha/kaulmegha.github.io)
 - **Live site:** https://kaulmegha.github.io/
-- **Stack:** Angular 21, standalone components, Bootstrap, AOS animations
+- **Stack:** Angular 22, standalone components, Bootstrap, AOS animations
 - **CI/CD:** GitHub Actions → `gh-pages` branch → GitHub Pages
 - **Contact form:** Formspree (delivers to megha.aa12@gmail.com)
 
