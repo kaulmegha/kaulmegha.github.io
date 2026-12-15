@@ -1,4 +1,4 @@
-import {Component, inject} from '@angular/core';
+import {Component, inject, ChangeDetectionStrategy} from '@angular/core';
 import {BuildInformationToken} from '../../services/build-information';
 import {environment} from '../../../environments/environment';
 
@@ -7,6 +7,7 @@ import {environment} from '../../../environments/environment';
   standalone: true,
   templateUrl: './footer.component.html',
   styleUrls: ['./footer.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [{provide: BuildInformationToken, useValue: environment.build}]
 })
 export class FooterComponent {

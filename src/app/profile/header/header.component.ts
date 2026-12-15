@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {Location, LocationStrategy, PathLocationStrategy} from '@angular/common';
 
 @Component({
@@ -6,6 +6,7 @@ import {Location, LocationStrategy, PathLocationStrategy} from '@angular/common'
   standalone: true,
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [Location, {provide: LocationStrategy, useClass: PathLocationStrategy}]
 })
 export class HeaderComponent {

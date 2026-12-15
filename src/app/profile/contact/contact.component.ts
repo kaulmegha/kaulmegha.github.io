@@ -1,4 +1,4 @@
-import {Component, inject} from '@angular/core';
+import {Component, inject, ChangeDetectionStrategy} from '@angular/core';
 import {NgIf} from '@angular/common';
 import {ReactiveFormsModule, FormControl, FormGroup, Validators} from '@angular/forms';
 import {ContactServiceToken} from '../../services/contact/contact.service';
@@ -11,6 +11,7 @@ import {Contact} from '../../models/contact';
   imports: [ReactiveFormsModule, NgIf],
   templateUrl: './contact.component.html',
   styleUrls: ['./contact.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [{provide: ContactServiceToken, useClass: FormspreeContactService}]
 })
 export class ContactComponent {

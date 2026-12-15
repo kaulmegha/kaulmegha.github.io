@@ -1,10 +1,10 @@
 # Stage 1: Build the Angular app
-FROM node:18-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
 COPY package*.json ./
-RUN npm install
+RUN npm ci
 
 COPY . .
 
@@ -16,7 +16,7 @@ FROM nginx:alpine
 
 RUN rm -rf /usr/share/nginx/html/*
 
-COPY --from=builder /app/dist/megha-kaul /usr/share/nginx/html
+COPY --from=builder /app/dist/megha-kaul/browser /usr/share/nginx/html
 
 EXPOSE 80
 

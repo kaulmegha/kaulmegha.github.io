@@ -4,9 +4,9 @@ Live at: https://kaulmegha.github.io/
 
 ## Run locally
 
-**With Node:**
+**With Node** (22.22.3+ or 24.15+):
 ```bash
-npm install --legacy-peer-deps
+npm ci
 npm start
 ```
 Open http://localhost:4200

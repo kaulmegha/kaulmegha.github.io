@@ -1,4 +1,4 @@
-import {Component, inject, OnInit} from '@angular/core';
+import {Component, inject, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {AsyncPipe, NgFor, NgTemplateOutlet} from '@angular/common';
 import {AboutServiceToken} from '../../services/about/about.service';
 import {MockAboutService} from '../../services/about/mock-about.service';
@@ -10,6 +10,7 @@ import {Observable} from 'rxjs';
   imports: [AsyncPipe, NgFor, NgTemplateOutlet],
   templateUrl: './about.component.html',
   styleUrls: ['./about.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [{provide: AboutServiceToken, useClass: MockAboutService}]
 })
 export class AboutComponent implements OnInit {
